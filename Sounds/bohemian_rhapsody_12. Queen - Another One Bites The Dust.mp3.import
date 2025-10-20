@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/bohemian_rhapsody_12. Queen - Another One Bites The Dust.mp3-2504c90da02114f8afa41e02c6a8c6fd.mp3str"
+
+[deps]
+
+source_file="res://Sounds/bohemian_rhapsody_12. Queen - Another One Bites The Dust.mp3"
+dest_files=[ "res://.import/bohemian_rhapsody_12. Queen - Another One Bites The Dust.mp3-2504c90da02114f8afa41e02c6a8c6fd.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

@@ -1,0 +1,170 @@
+[gd_scene load_steps=20 format=2]
+
+[ext_resource path="res://Scripts/Menu.gd" type="Script" id=1]
+[ext_resource path="res://SONGS G/ROCK.png" type="Texture" id=2]
+[ext_resource path="res://SONGS G/DANCEMONKEY.png" type="Texture" id=3]
+[ext_resource path="res://Fonts/heartbit2x.tres" type="DynamicFont" id=4]
+[ext_resource path="res://test1.png" type="Texture" id=5]
+[ext_resource path="res://test1CL.png" type="Texture" id=6]
+[ext_resource path="res://CURSOR.png" type="Texture" id=7]
+[ext_resource path="res://backgroung.png" type="Texture" id=8]
+[ext_resource path="res://SONGS G/LEVECL.png" type="Texture" id=9]
+[ext_resource path="res://SONGS G/ANOTHERONECL.png" type="Texture" id=10]
+[ext_resource path="res://Sounds/bell_ding.ogg" type="AudioStream" id=11]
+[ext_resource path="res://SONGS G/RASPUTINCL.png" type="Texture" id=12]
+[ext_resource path="res://SONGS G/LEVE.png" type="Texture" id=13]
+[ext_resource path="res://SONGS G/ANOTHERONE.png" type="Texture" id=14]
+[ext_resource path="res://SONGS G/DANCEMONKEYCL.png" type="Texture" id=15]
+[ext_resource path="res://SONGS G/BILLIE.png" type="Texture" id=16]
+[ext_resource path="res://SONGS G/BILLIECL.png" type="Texture" id=17]
+[ext_resource path="res://SONGS G/RASPUTIN.png" type="Texture" id=18]
+[ext_resource path="res://SONGS G/ROCKCL.png" type="Texture" id=19]
+
+[node name="Menu" type="Node2D"]
+script = ExtResource( 1 )
+
+[node name="Sprite" type="Sprite" parent="."]
+texture = ExtResource( 8 )
+centered = false
+
+[node name="Start_Button" type="TextureButton" parent="."]
+margin_left = 35.0
+margin_top = 83.0
+margin_right = 105.0
+margin_bottom = 114.0
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 15 )
+texture_hover = ExtResource( 15 )
+expand = true
+
+[node name="Start_Button2" type="TextureButton" parent="."]
+margin_left = 35.0
+margin_top = 120.0
+margin_right = 105.0
+margin_bottom = 151.0
+texture_normal = ExtResource( 16 )
+texture_pressed = ExtResource( 17 )
+texture_hover = ExtResource( 17 )
+expand = true
+
+[node name="Start_Button3" type="TextureButton" parent="."]
+margin_left = 125.0
+margin_top = 83.0
+margin_right = 195.0
+margin_bottom = 114.0
+texture_normal = ExtResource( 14 )
+texture_pressed = ExtResource( 10 )
+texture_hover = ExtResource( 10 )
+expand = true
+
+[node name="Start_Button4" type="TextureButton" parent="."]
+margin_left = 125.0
+margin_top = 120.0
+margin_right = 195.0
+margin_bottom = 151.0
+rect_scale = Vector2( 1.00685, 0.959779 )
+texture_normal = ExtResource( 18 )
+texture_pressed = ExtResource( 12 )
+texture_hover = ExtResource( 12 )
+expand = true
+
+[node name="Start_Button5" type="TextureButton" parent="."]
+margin_left = 215.0
+margin_top = 83.0
+margin_right = 285.0
+margin_bottom = 114.0
+texture_normal = ExtResource( 13 )
+texture_pressed = ExtResource( 9 )
+texture_hover = ExtResource( 9 )
+expand = true
+
+[node name="Start_Button6" type="TextureButton" parent="."]
+margin_left = 215.0
+margin_top = 120.0
+margin_right = 285.0
+margin_bottom = 151.0
+rect_scale = Vector2( 0.996598, 0.959032 )
+texture_normal = ExtResource( 2 )
+texture_pressed = ExtResource( 19 )
+texture_hover = ExtResource( 19 )
+expand = true
+
+[node name="HSlider" type="HSlider" parent="."]
+margin_left = 256.0
+margin_top = 8.0
+margin_right = 312.0
+margin_bottom = 24.0
+custom_icons/grabber_highlight = ExtResource( 7 )
+custom_icons/grabber = ExtResource( 7 )
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="Label" type="Label" parent="."]
+margin_left = 216.0
+margin_top = 8.0
+margin_right = 256.0
+margin_bottom = 22.0
+rect_scale = Vector2( 0.995642, 1 )
+custom_colors/font_color = Color( 0.964706, 0.839216, 0.741176, 1 )
+custom_fonts/font = ExtResource( 4 )
+text = "sound"
+align = 1
+valign = 1
+
+[node name="ColorRect" type="ColorRect" parent="."]
+margin_left = 41.0
+margin_top = 53.0
+margin_right = 281.0
+margin_bottom = 76.0
+color = Color( 0.184314, 0.2, 0.188235, 1 )
+
+[node name="Label3" type="Label" parent="."]
+margin_left = 50.0
+margin_top = 53.0
+margin_right = 263.0
+margin_bottom = 75.0
+rect_scale = Vector2( 0.995642, 1 )
+custom_colors/font_color = Color( 0.6, 0.721569, 0.509804, 1 )
+custom_colors/font_outline_modulate = Color( 0, 0, 0, 1 )
+custom_colors/font_color_shadow = Color( 0, 0, 0, 1 )
+custom_fonts/font = ExtResource( 4 )
+text = "Choose the song you wanna VIBE too !!"
+align = 1
+valign = 1
+
+[node name="Label2" type="Label" parent="."]
+margin_left = 62.0
+margin_top = 152.0
+margin_right = 210.0
+margin_bottom = 166.0
+rect_scale = Vector2( 1.5, 1.5 )
+rect_clip_content = true
+custom_colors/font_color = Color( 0.760784, 0.396078, 0.109804, 1 )
+custom_colors/font_outline_modulate = Color( 0, 0, 0, 1 )
+custom_colors/font_color_shadow = Color( 0, 0, 0, 1 )
+custom_fonts/font = ExtResource( 4 )
+text = "controls: arrows :<  , ^ ,  >"
+align = 1
+valign = 1
+
+[node name="TextureButton" type="TextureButton" parent="."]
+margin_left = 259.728
+margin_top = 24.712
+margin_right = 307.728
+margin_bottom = 42.712
+texture_normal = ExtResource( 5 )
+texture_pressed = ExtResource( 6 )
+texture_hover = ExtResource( 6 )
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="TextureButton"]
+stream = ExtResource( 11 )
+
+[connection signal="button_down" from="Start_Button" to="." method="_on_Start_Button_button_down"]
+[connection signal="button_down" from="Start_Button2" to="." method="_on_Start_Button2_button_down"]
+[connection signal="button_down" from="Start_Button3" to="." method="_on_Start_Button3_button_down"]
+[connection signal="button_down" from="Start_Button4" to="." method="_on_Start_Button4_button_down"]
+[connection signal="button_down" from="Start_Button5" to="." method="_on_Start_Button5_button_down"]
+[connection signal="button_down" from="Start_Button6" to="." method="_on_Start_Button6_button_down"]
+[connection signal="value_changed" from="HSlider" to="." method="_on_HSlider_value_changed"]
+[connection signal="pressed" from="TextureButton" to="." method="_on_TextureButton_pressed"]
